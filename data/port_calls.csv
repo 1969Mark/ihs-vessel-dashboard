@@ -1,0 +1,23 @@
+IMO,PortName,Country,ArrivalDate,DepartureDate,Type
+9353333,Tromsø,Norway,2024-12-01,2024-12-03,Historical
+9353333,Bergen,Norway,2024-12-10,2024-12-12,Historical
+9353333,Oslo,Norway,2024-12-20,2024-12-22,Historical
+9353333,Stavanger,Norway,2025-01-05,2025-01-07,Scheduled
+9353333,Kristiansand,Norway,2025-01-15,2025-01-17,Scheduled
+9876543,Singapore,Singapore,2024-11-28,2024-11-30,Historical
+9876543,Hong Kong,China,2024-12-08,2024-12-10,Historical
+9876543,Shanghai,China,2024-12-18,2024-12-20,Historical
+9876543,Busan,South Korea,2024-12-25,2024-12-27,Historical
+9876543,Yokohama,Japan,2025-01-05,2025-01-08,Scheduled
+9876543,Los Angeles,USA,2025-01-20,2025-01-25,Scheduled
+9123456,Newcastle,Australia,2024-12-05,2024-12-08,Historical
+9123456,Port Hedland,Australia,2024-12-15,2024-12-18,Historical
+9123456,Dampier,Australia,2024-12-22,2024-12-25,Historical
+9123456,Qingdao,China,2025-01-10,2025-01-14,Scheduled
+9234567,Ras Tanura,Saudi Arabia,2024-12-08,2024-12-10,Historical
+9234567,Fujairah,UAE,2024-12-18,2024-12-20,Historical
+9234567,Singapore,Singapore,2024-12-25,2024-12-28,Historical
+9234567,Ulsan,South Korea,2025-01-12,2025-01-15,Scheduled
+9345678,Kaohsiung,Taiwan,2024-12-10,2024-12-12,Historical
+9345678,Manila,Philippines,2024-12-20,2024-12-22,Historical
+9345678,Ho Chi Minh,Vietnam,2025-01-08,2025-01-10,Scheduled
